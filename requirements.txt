@@ -1,0 +1,29 @@
+
+# Data processing
+pandas
+numpy
+openpyxl
+
+# Natural language processing
+nltk
+regex
+rapidfuzz
+langdetect
+
+# Machine learning
+scikit-learn
+joblib
+
+# Visualization
+matplotlib
+seaborn
+
+# Chatbot interface
+streamlit
+
+# Jupyter notebook environment
+jupyter
+ipykernel
+
+# Testing
+pytest
