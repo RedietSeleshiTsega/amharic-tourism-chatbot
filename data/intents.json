@@ -1,0 +1,110 @@
+{
+  "historical_information": {
+    "description": "History and historical significance",
+    "survey_question_id": "Q01",
+    "training_note": "Review actual question before assigning label; scenario is only a suggested label."
+  },
+  "transportation": {
+    "description": "Travel routes and modes",
+    "survey_question_id": "Q02",
+    "training_note": "Review actual question before assigning label; scenario is only a suggested label."
+  },
+  "tourist_attractions": {
+    "description": "Named sites and museums to visit",
+    "survey_question_id": "Q03",
+    "training_note": "Review actual question before assigning label; scenario is only a suggested label.",
+    "distinction": "Named places; tourist_activities is what to do."
+  },
+  "best_time_to_visit": {
+    "description": "Season or climate for visiting",
+    "survey_question_id": "Q04",
+    "training_note": "Review actual question before assigning label; scenario is only a suggested label."
+  },
+  "travel_safety": {
+    "description": "Security and safety advice",
+    "survey_question_id": "Q05",
+    "training_note": "Review actual question before assigning label; scenario is only a suggested label."
+  },
+  "festival_information": {
+    "description": "Festival dates, venues or schedules",
+    "survey_question_id": "Q06",
+    "training_note": "Review actual question before assigning label; scenario is only a suggested label.",
+    "distinction": "Date or venue; cultural_information is meaning or tradition."
+  },
+  "cultural_information": {
+    "description": "Meaning, traditions and customs",
+    "survey_question_id": "Q07",
+    "training_note": "Review actual question before assigning label; scenario is only a suggested label."
+  },
+  "accommodation": {
+    "description": "Lodging and hotel choices",
+    "survey_question_id": "Q08",
+    "training_note": "Review actual question before assigning label; scenario is only a suggested label."
+  },
+  "tourist_activities": {
+    "description": "Recreation and activities",
+    "survey_question_id": "Q09",
+    "training_note": "Review actual question before assigning label; scenario is only a suggested label."
+  },
+  "entrance_fee": {
+    "description": "Admission fees for attractions",
+    "survey_question_id": "Q10",
+    "training_note": "Review actual question before assigning label; scenario is only a suggested label."
+  },
+  "visa_information": {
+    "description": "Visa and entry requirements",
+    "survey_question_id": "Q11",
+    "training_note": "Review actual question before assigning label; scenario is only a suggested label."
+  },
+  "traditional_food": {
+    "description": "Food and drink information",
+    "survey_question_id": "Q12",
+    "training_note": "Review actual question before assigning label; scenario is only a suggested label."
+  },
+  "destination_recommendation": {
+    "description": "Choosing a destination",
+    "survey_question_id": "Q13",
+    "training_note": "Review actual question before assigning label; scenario is only a suggested label."
+  },
+  "itinerary_planning": {
+    "description": "Organizing visits across time",
+    "survey_question_id": "Q14",
+    "training_note": "Review actual question before assigning label; scenario is only a suggested label."
+  },
+  "opening_hours": {
+    "description": "Opening and closing times",
+    "survey_question_id": "Q15",
+    "training_note": "Review actual question before assigning label; scenario is only a suggested label."
+  },
+  "travel_budget": {
+    "description": "Overall travel costs",
+    "survey_question_id": "Q16",
+    "training_note": "Review actual question before assigning label; scenario is only a suggested label.",
+    "distinction": "Overall trip costs; entrance_fee is specific admission."
+  },
+  "alternative_recommendation": {
+    "description": "Request for another option in context",
+    "survey_question_id": "Q17",
+    "training_note": "Review actual question before assigning label; scenario is only a suggested label."
+  },
+  "greeting": {
+    "description": "Conversation opening",
+    "survey_question_id": null,
+    "training_note": "Review actual question before assigning label; scenario is only a suggested label."
+  },
+  "gratitude": {
+    "description": "Thanks",
+    "survey_question_id": null,
+    "training_note": "Review actual question before assigning label; scenario is only a suggested label."
+  },
+  "out_of_scope": {
+    "description": "Unrelated or unsupported requests",
+    "survey_question_id": null,
+    "training_note": "Review actual question before assigning label; scenario is only a suggested label."
+  },
+  "location_information": {
+    "description": "Geographic location of a named entity",
+    "survey_question_id": null,
+    "training_note": "Added after survey design; use naturally collected or explicitly labeled supplementary samples."
+  }
+}
