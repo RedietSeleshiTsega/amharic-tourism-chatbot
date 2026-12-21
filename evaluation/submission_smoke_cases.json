@@ -1,0 +1,12 @@
+{
+  "reference_provenance":"agent_authored_confirmation_expectations_not_human_verified",
+  "purpose":"Additional final conversation checks; preserve the earlier frozen diagnostic definitions and never use these questions for training.",
+  "cases":[
+    {"id":"S01","turns":[
+      {"question":"Tell me the history of Lalibella","language":"english","intent":"historical_information","entities":[],"entries":[null],"statuses":["clarification"],"state":{"pending_clarification":{"kind":"entity"}}},
+      {"question":"yes","language":"english","intent":"historical_information","entities":[],"entries":["KB001"],"statuses":["answer"],"state":{"current_destination":"lalibela"}}]},
+    {"id":"S02","turns":[
+      {"question":"What hotels can I stay at in Hawassaa?","language":"english","intent":"accommodation","entities":[],"entries":[null],"statuses":["clarification"],"state":{"pending_clarification":{"kind":"entity"}}},
+      {"question":"yes","language":"english","intent":"accommodation","entities":[],"entries":["KB008"],"statuses":["answer"],"state":{"current_destination":"hawassa"}}]}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "version": "submission-v1",
+  "frozen_at_utc": "2026-12-15T14:52:49.710822+00:00",
+  "reference_provenance": "agent_authored_not_human_verified",
+  "sha256": {
+    "evaluation/entity_cases.json": "8910973711e01af3ce655abd204d27acf184a3c9ec040b5681fd1350ca3fb741",
+    "evaluation/retrieval_cases.json": "b9177cfd1b97b5b5e59b537439e461fa1a7aaa624052b2ab362bd91f4ce2db88",
+    "evaluation/chatbot_cases.json": "145f47463d5b5f0c546b3c427922eab5a477aee947018c04e2b5e988224d4d2f"
+  },
+  "purpose": "Define expectations before executing diagnostic cases; evaluation-only, never training or selection"
+}

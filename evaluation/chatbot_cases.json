@@ -1,0 +1,55 @@
+{
+  "version":"submission-v1",
+  "reference_provenance":"agent_authored_behavior_expectations_pending_human_verification",
+  "scope":"34 diagnostic conversation cases, 42 turns; no training use, model selection or claim of representative population accuracy. Includes known weaknesses and unrelated inputs sharing vocabulary.",
+  "cases":[
+    {"id":"C01","turns":[{"question":"Tell me about the history of Lalibela","language":"english","intent":"historical_information","entities":["lalibela"],"entries":["KB001"],"statuses":["answer"]}]},
+    {"id":"C02","turns":[{"question":"የላሊበላ አብያተ ክርስቲያናት ታሪክ ምንድን ነው?","language":"amharic","intent":"historical_information","entities":["lalibela"],"entries":["KB001"],"statuses":["answer"]}]},
+    {"id":"C03","turns":[{"question":"lalibela endet yeteseraw?","language":"romanized_amharic","intent":"historical_information","entities":["lalibela"],"entries":["KB001"],"statuses":["answer"]}]},
+    {"id":"C04","turns":[{"question":"What hotels can I stay at in Hawassa?","language":"english","intent":"accommodation","entities":["hawassa"],"entries":["KB008"],"statuses":["answer"]}]},
+    {"id":"C05","turns":[{"question":"በሐዋሳ ጥሩ ሆቴሎች የት አሉ?","language":"amharic","intent":"accommodation","entities":["hawassa"],"entries":["KB008"],"statuses":["answer"]}]},
+    {"id":"C06","turns":[{"question":"hawassa wist yet marefia hotel ale?","language":"romanized_amharic","intent":"accommodation","entities":["hawassa"],"entries":["KB008"],"statuses":["answer"]}]},
+    {"id":"C07","turns":[{"question":"How do I travel from Addis Ababa to Lalibela?","language":"english","intent":"transportation","entities":["addis_ababa","lalibela"],"entries":["KB002"],"statuses":["answer"]}]},
+    {"id":"C08","turns":[{"question":"ከአዲስ አበባ ወደ ላሊበላ በምን መጓጓዣ መሄድ እችላለሁ?","language":"amharic","intent":"transportation","entities":["addis_ababa","lalibela"],"entries":["KB002"],"statuses":["answer"]}]},
+    {"id":"C09","turns":[{"question":"What tourist attractions can I visit in Harar?","language":"english","intent":"tourist_attractions","entities":["harar"],"entries":["KB003"],"statuses":["answer"]}]},
+    {"id":"C10","turns":[{"question":"በሐረር የትኞቹን የቱሪስት መስህቦች ልጎብኝ?","language":"amharic","intent":"tourist_attractions","entities":["harar"],"entries":["KB003"],"statuses":["answer"]}]},
+    {"id":"C11","turns":[{"question":"When is the best time to visit Bale Mountains?","language":"english","intent":"best_time_to_visit","entities":["bale_mountains"],"entries":["KB004"],"statuses":["answer"]}]},
+    {"id":"C12","turns":[{"question":"የባሌ ተራሮችን ለመጎብኘት ምርጡ ጊዜ መቼ ነው?","language":"amharic","intent":"best_time_to_visit","entities":["bale_mountains"],"entries":["KB004"],"statuses":["answer"]}]},
+    {"id":"C13","turns":[{"question":"When is Timket celebrated?","language":"english","intent":"festival_information","entities":["timket"],"entries":["KB006"],"statuses":["answer"]}]},
+    {"id":"C14","turns":[{"question":"ጥምቀት መቼ ይከበራል?","language":"amharic","intent":"festival_information","entities":["timket"],"entries":["KB006"],"statuses":["answer"]}]},
+    {"id":"C15","turns":[{"question":"What is the cultural meaning of Meskel?","language":"english","intent":"cultural_information","entities":["meskel"],"entries":["KB007"],"statuses":["answer"]}]},
+    {"id":"C16","turns":[{"question":"Which traditional Ethiopian food should I try?","language":"english","intent":"traditional_food","entities":["food"],"entries":["KB012"],"statuses":["answer"]}]},
+    {"id":"C17","turns":[{"question":"የኢትዮጵያ ምግብ ለመቅመስ ምን ትመክረኛለህ?","language":"amharic","intent":"traditional_food","entities":["food"],"entries":["KB012"],"statuses":["answer"]}]},
+    {"id":"C18","turns":[{"question":"Is it safe to travel to Danakil today?","language":"english","intent":"travel_safety","entities":["danakil"],"entries":["KB005"],"statuses":["answer"]}]},
+    {"id":"C19","turns":[{"question":"How much does a trip to Lalibela cost in total?","language":"english","intent":"travel_budget","entities":["lalibela"],"entries":["KB016"],"statuses":["clarification"]}]},
+    {"id":"C20","turns":[{"question":"What is the entrance fee for Lalibela?","language":"english","intent":"entrance_fee","entities":["lalibela"],"entries":["KB050"],"statuses":["fallback"]}]},
+    {"id":"C21","turns":[{"question":"What are museum opening hours in Addis Ababa?","language":"english","intent":"opening_hours","entities":["addis_ababa"],"entries":["KB015"],"statuses":["clarification"]}]},
+    {"id":"C22","turns":[{"question":"What hotels are available in Atlantis?","language":"english","intent":"accommodation","entities":[],"entries":[null],"statuses":["clarification","fallback"]}]},
+    {"id":"C23","turns":[{"question":"Explain Python decorators","language":"english","intent":"out_of_scope","entities":[],"entries":[null,"KB067"],"statuses":["fallback","dialogue"]}]},
+    {"id":"C24","turns":[{"question":"What tourist attractions are in Paris?","language":"english","intent":"tourist_attractions","entities":[],"entries":[null],"statuses":["clarification","fallback"]}]},
+    {"id":"C25","turns":[{"question":"Tell me the history of Lalibela and Gondar","language":"english","intent":"historical_information","entities":["lalibela","gondar"],"entries":[null],"statuses":["clarification"]}]},
+    {"id":"C26","turns":[{"question":"ላሊበላ history ንገረኝ","language":"code_mixed","intent":"historical_information","entities":["lalibela"],"entries":["KB001"],"statuses":["answer"]}]},
+    {"id":"C27","turns":[
+      {"question":"Tell me the history of Lalibela","language":"english","intent":"historical_information","entities":["lalibela"],"entries":["KB001"],"statuses":["answer"],"state":{"current_destination":"lalibela"}},
+      {"question":"How can I get there?","language":"english","intent":"transportation","entities":[],"entries":[null],"statuses":["clarification"],"state":{"current_destination":"lalibela","pending_clarification":{"kind":"origin"}}}]},
+    {"id":"C28","turns":[
+      {"question":"What hotels can I stay at in Hawassa?","language":"english","intent":"accommodation","entities":["hawassa"],"entries":["KB008"],"statuses":["answer"],"state":{"current_destination":"hawassa","mentioned_accommodation":{"entry_id":"KB008"}}},
+      {"question":"Can you suggest a cheaper one?","language":"english","intent":"alternative_recommendation","entities":[],"entries":["KB017"],"statuses":["clarification"],"state":{"current_destination":"hawassa","mentioned_accommodation":{"entry_id":"KB008"}}}]},
+    {"id":"C29","turns":[
+      {"question":"How can I travel to Lalibela?","language":"english","intent":"transportation","entities":["lalibela"],"entries":[null],"statuses":["clarification"],"state":{"current_destination":"lalibela","pending_clarification":{"kind":"origin"}}},
+      {"question":"from Addis Ababa","language":"english","intent":"transportation","entities":["addis_ababa"],"entries":["KB002"],"statuses":["answer"],"state":{"current_destination":"lalibela","origin_location":"addis_ababa"}},
+      {"question":"Can I go there from Gondar?","language":"english","intent":"transportation","entities":["gondar"],"entries":[null],"statuses":["fallback"],"state":{"current_destination":"lalibela","origin_location":"gondar"}}]},
+    {"id":"C30","turns":[
+      {"question":"Tell me the history of Lalibela","language":"english","intent":"historical_information","entities":["lalibela"],"entries":["KB001"],"statuses":["answer"],"state":{"current_destination":"lalibela"}},
+      {"question":"What hotels can I stay at in Hawassa?","language":"english","intent":"accommodation","entities":["hawassa"],"entries":["KB008"],"statuses":["answer"],"state":{"current_destination":"hawassa"}}]},
+    {"id":"C31","turns":[
+      {"question":"Tell me the history of Lalibela","language":"english","intent":"historical_information","entities":["lalibela"],"entries":["KB001"],"statuses":["answer"]},
+      {"question":"What hotels are available in Atlantis?","language":"english","intent":"accommodation","entities":[],"entries":[null],"statuses":["clarification","fallback"],"state":{"current_destination":"lalibela"}},
+      {"question":"Tell me about tourist attractions in Harar","language":"english","intent":"tourist_attractions","entities":["harar"],"entries":["KB003"],"statuses":["answer"],"state":{"current_destination":"harar"}}]},
+    {"id":"C32","turns":[
+      {"question":"What hotels can I stay at in Hawassa?","language":"english","intent":"accommodation","entities":["hawassa"],"entries":["KB008"],"statuses":["answer"]},
+      {"question":"What are Lalibela entrance fees?","language":"english","intent":"entrance_fee","entities":["lalibela"],"entries":["KB050"],"statuses":["fallback"],"state":{"current_destination":"lalibela","mentioned_accommodation":null}}]},
+    {"id":"C33","turns":[{"question":"Can you recommend a Python book?","language":"english","intent":"out_of_scope","entities":[],"entries":[null,"KB067"],"statuses":["fallback","dialogue"]}]},
+    {"id":"C34","turns":[{"question":"How do I build a hotel booking website?","language":"english","intent":"out_of_scope","entities":[],"entries":[null,"KB067"],"statuses":["fallback","dialogue"]}]}
+  ]
+}
