@@ -21,6 +21,27 @@ __pycache__/
 
 # Private raw survey data
 data/raw/*
+data/survey/
+
+# Unreviewed survey text, private audits, splits and executed notebook copies
+data/processed/survey_*
+
+# Local dataset derivatives pending relevance, attribution and license review
+data/processed/amqa_*
+data/processed/tourism_avqa_*
+data/processed/unified_*
+data/processed/dataset_*
+data/processed/questions_labeled.csv
+data/processed/train.csv
+data/processed/validation.csv
+data/processed/test.csv
+data/processed/manual_annotations.csv
+data/processed/intent_*
+data/processed/chatbot_*
+
+# Fitted vocabularies, private evaluation examples and local model state
+models/intent_classifier*.joblib
+models/model_metadata*.json
 
 # Operating system files
 .DS_Store
