@@ -1,0 +1,77 @@
+{
+  "scope": "New direct retrieval test cases; labels authored from upgraded records, not independent end-to-end evaluation.",
+  "cases": [
+    {
+      "id": "N01",
+      "question": "የሐረር ታሪክ ምንድን ነው?",
+      "intent": "historical_information",
+      "entity": "harar",
+      "entry": "KB068",
+      "status": "answer",
+      "requires_update": false
+    },
+    {
+      "id": "N02",
+      "question": "የሐረር ባህል ምን ይመስላል?",
+      "intent": "cultural_information",
+      "entity": "harar",
+      "entry": "KB069",
+      "status": "answer",
+      "requires_update": false
+    },
+    {
+      "id": "N03",
+      "question": "ሐዋሳ ምን ልጎብኝ?",
+      "intent": "tourist_attractions",
+      "entity": "hawassa",
+      "entry": "KB070",
+      "status": "answer",
+      "requires_update": false
+    },
+    {
+      "id": "N04",
+      "question": "ሐዋሳ ምን ማድረግ እችላለሁ?",
+      "intent": "tourist_activities",
+      "entity": "hawassa",
+      "entry": "KB071",
+      "status": "answer",
+      "requires_update": true
+    },
+    {
+      "id": "N05",
+      "question": "አርባ ምንጭ የት ልጎብኝ?",
+      "intent": "tourist_attractions",
+      "entity": "arba_minch",
+      "entry": "KB072",
+      "status": "answer",
+      "requires_update": false
+    },
+    {
+      "id": "N06",
+      "question": "አርባ ምንጭ መቼ መጎብኘት ይመከራል?",
+      "intent": "best_time_to_visit",
+      "entity": "arba_minch",
+      "entry": "KB073",
+      "status": "answer",
+      "requires_update": true
+    },
+    {
+      "id": "N07",
+      "question": "ሰሜን ተራሮች ምን ልጎብኝ?",
+      "intent": "tourist_attractions",
+      "entity": "simien",
+      "entry": "KB074",
+      "status": "answer",
+      "requires_update": true
+    },
+    {
+      "id": "N08",
+      "question": "የጎንደር ባህላዊ ቅርስ ምንድን ነው?",
+      "intent": "cultural_information",
+      "entity": "gondar",
+      "entry": "KB075",
+      "status": "answer",
+      "requires_update": false
+    }
+  ]
+}

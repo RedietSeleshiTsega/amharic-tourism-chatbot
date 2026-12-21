@@ -1,0 +1,11 @@
+{
+  "source_baseline_sha256": "f060d321347ec83036c0b91a9d79f1d0daafef6c6505856c3234296a79804ae1",
+  "baseline_records": 67,
+  "candidate_records": 75,
+  "baseline_facts": 43,
+  "candidate_facts": 51,
+  "improved_records": 16,
+  "new_records": 8,
+  "new_sources": 11,
+  "baseline_existing_ids_preserved": true
+}

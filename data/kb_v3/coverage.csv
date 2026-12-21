@@ -1,0 +1,13 @@
+﻿destination,location_information,transportation,tourist_attractions,tourist_activities,historical_information,cultural_information,festival_information,accommodation,best_time_to_visit,itinerary_planning,entrance_fee,opening_hours,travel_budget,travel_safety,traditional_food
+Addis Ababa,fact,fact,fact,fact,fact,fact,not covered,fact,planning guidance,planning guidance,fallback/clarification,fallback/clarification,fallback/clarification,fallback/clarification,fact
+Hawassa,fact,fact,fact,fact,not covered,fact,fact,fact,fallback/clarification,planning guidance,fallback/clarification,fallback/clarification,fallback/clarification,fallback/clarification,fact
+Harar,fact,fact,fact,fact,fact,fact,fact,fact,planning guidance,planning guidance,fallback/clarification,fallback/clarification,fallback/clarification,fallback/clarification,not covered
+Lalibela,fact,fact,fact,fact,fact,fact,fact,fact,planning guidance,planning guidance,fallback/clarification,fallback/clarification,fallback/clarification,fallback/clarification,not covered
+Gondar,fact,fact,fact,fact,fact,fact,fact,fallback/clarification,planning guidance,planning guidance,fallback/clarification,fallback/clarification,fallback/clarification,fallback/clarification,not covered
+Bahir Dar,fact,fact,fact,fact,fact,fact,fact,fact,planning guidance,planning guidance,fallback/clarification,fallback/clarification,fallback/clarification,fallback/clarification,not covered
+Axum,fact,fact,fact,fact,fact,fact,fact,fallback/clarification,planning guidance,planning guidance,fallback/clarification,fallback/clarification,fallback/clarification,fallback/clarification,not covered
+Arba Minch,fact,fact,fact,fact,fact,fact,not covered,fact,fact,planning guidance,fallback/clarification,fallback/clarification,fallback/clarification,fallback/clarification,not covered
+Bishoftu,fact,fact,fact,fact,fact,fact,fact,fact,planning guidance,planning guidance,fallback/clarification,fallback/clarification,fallback/clarification,fallback/clarification,not covered
+Simien Mountains,fact,fact,fact,fact,not covered,not covered,not covered,fact,planning guidance,planning guidance,fallback/clarification,fallback/clarification,fallback/clarification,fallback/clarification,not covered
+Bale Mountains,fact,fact,fact,fact,not covered,not covered,not covered,fact,fact,planning guidance,fallback/clarification,fallback/clarification,fallback/clarification,fallback/clarification,not covered
+Danakil,fact,fact,fact,fact,not covered,not covered,not covered,fallback/clarification,fallback/clarification,planning guidance,fallback/clarification,fallback/clarification,fallback/clarification,fact,not covered

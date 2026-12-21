@@ -1,0 +1,442 @@
+[
+  {
+    "entry_id": "KB018",
+    "entity_id": "lalibela",
+    "intent": "tourist_attractions",
+    "action": "revised",
+    "old_record_type": "fact",
+    "record_type": "fact",
+    "canonical_question_am": "ላሊበላ ምን ልይ?",
+    "source_ids": "S038"
+  },
+  {
+    "entry_id": "KB068",
+    "entity_id": "harar",
+    "intent": "historical_information",
+    "action": "revised",
+    "old_record_type": "fact",
+    "record_type": "fact",
+    "canonical_question_am": "የሐረር ታሪክ ምንድን ነው?",
+    "source_ids": "S039"
+  },
+  {
+    "entry_id": "KB002",
+    "entity_id": "lalibela",
+    "intent": "transportation",
+    "action": "revised",
+    "old_record_type": "fact",
+    "record_type": "fact",
+    "canonical_question_am": "ከአዲስ አበባ ወደ ላሊበላ እንዴት እሄዳለሁ?",
+    "source_ids": "S085;S003"
+  },
+  {
+    "entry_id": "KB104",
+    "entity_id": "hawassa",
+    "intent": "transportation",
+    "action": "revised",
+    "old_record_type": "fact",
+    "record_type": "fact",
+    "canonical_question_am": "ከአዲስ አበባ ወደ ሐዋሳ እንዴት መሄድ እችላለሁ?",
+    "source_ids": "S081;S061"
+  },
+  {
+    "entry_id": "KB105",
+    "entity_id": "addis_ababa",
+    "intent": "transportation",
+    "action": "revised",
+    "old_record_type": "fact",
+    "record_type": "fact",
+    "canonical_question_am": "ከሐዋሳ ወደ አዲስ አበባ እንዴት መሄድ እችላለሁ?",
+    "source_ids": "S082;S062"
+  },
+  {
+    "entry_id": "KB106",
+    "entity_id": "arba_minch",
+    "intent": "transportation",
+    "action": "revised",
+    "old_record_type": "fact",
+    "record_type": "fact",
+    "canonical_question_am": "ከአዲስ አበባ ወደ አርባ ምንጭ እንዴት መሄድ እችላለሁ?",
+    "source_ids": "S054;S082;S063"
+  },
+  {
+    "entry_id": "KB107",
+    "entity_id": "bahir_dar",
+    "intent": "transportation",
+    "action": "revised",
+    "old_record_type": "fact",
+    "record_type": "fact",
+    "canonical_question_am": "ከአዲስ አበባ ወደ ባሕር ዳር እንዴት መሄድ እችላለሁ?",
+    "source_ids": "S084;S051"
+  },
+  {
+    "entry_id": "KB108",
+    "entity_id": "gondar",
+    "intent": "transportation",
+    "action": "revised",
+    "old_record_type": "fact",
+    "record_type": "fact",
+    "canonical_question_am": "ከአዲስ አበባ ወደ ጎንደር እንዴት መሄድ እችላለሁ?",
+    "source_ids": "S086;S060"
+  },
+  {
+    "entry_id": "KB110",
+    "entity_id": "harar",
+    "intent": "transportation",
+    "action": "revised",
+    "old_record_type": "fact",
+    "record_type": "fact",
+    "canonical_question_am": "ከአዲስ አበባ ወደ ሐረር እንዴት መሄድ እችላለሁ?",
+    "source_ids": "S057"
+  },
+  {
+    "entry_id": "KB111",
+    "entity_id": "bishoftu",
+    "intent": "transportation",
+    "action": "revised",
+    "old_record_type": "fact",
+    "record_type": "fact",
+    "canonical_question_am": "ከአዲስ አበባ ወደ ቢሾፍቱ እንዴት መሄድ እችላለሁ?",
+    "source_ids": "S050"
+  },
+  {
+    "entry_id": "KB059",
+    "entity_id": "addis_ababa",
+    "intent": "entrance_fee",
+    "action": "revised",
+    "old_record_type": "fallback",
+    "record_type": "fact",
+    "canonical_question_am": "አዲስ አበባ የመግቢያ ክፍያ ስንት ነው?",
+    "source_ids": "S072;S073;S074"
+  },
+  {
+    "entry_id": "KB015",
+    "entity_id": "addis_ababa",
+    "intent": "opening_hours",
+    "action": "revised",
+    "old_record_type": "clarification",
+    "record_type": "fact",
+    "canonical_question_am": "የአዲስ አበባ ሙዚየሞች መቼ ይከፈታሉ?",
+    "source_ids": "S072;S073;S075"
+  },
+  {
+    "entry_id": "KB050",
+    "entity_id": "lalibela",
+    "intent": "entrance_fee",
+    "action": "revised",
+    "old_record_type": "fallback",
+    "record_type": "conditional_guidance",
+    "canonical_question_am": "ላሊበላ የመግቢያ ክፍያ ስንት ነው?",
+    "source_ids": "S088;S089"
+  },
+  {
+    "entry_id": "KB052",
+    "entity_id": "bale_mountains",
+    "intent": "entrance_fee",
+    "action": "revised",
+    "old_record_type": "fallback",
+    "record_type": "fact",
+    "canonical_question_am": "የባሌ ተራሮች የመግቢያ ክፍያ ስንት ነው?",
+    "source_ids": "S076"
+  },
+  {
+    "entry_id": "KB056",
+    "entity_id": "simien",
+    "intent": "entrance_fee",
+    "action": "revised",
+    "old_record_type": "fallback",
+    "record_type": "fact",
+    "canonical_question_am": "የሰሜን ተራሮች የመግቢያ ክፍያ ስንት ነው?",
+    "source_ids": "S078;S079"
+  },
+  {
+    "entry_id": "KB070",
+    "entity_id": "hawassa",
+    "intent": "tourist_attractions",
+    "action": "revised",
+    "old_record_type": "fact",
+    "record_type": "fact",
+    "canonical_question_am": "ሐዋሳ ምን ልጎብኝ?",
+    "source_ids": "S045"
+  },
+  {
+    "entry_id": "KB071",
+    "entity_id": "hawassa",
+    "intent": "tourist_activities",
+    "action": "revised",
+    "old_record_type": "fact",
+    "record_type": "fact",
+    "canonical_question_am": "ሐዋሳ ምን ማድረግ እችላለሁ?",
+    "source_ids": "S045"
+  },
+  {
+    "entry_id": "KB072",
+    "entity_id": "arba_minch",
+    "intent": "tourist_attractions",
+    "action": "revised",
+    "old_record_type": "fact",
+    "record_type": "fact",
+    "canonical_question_am": "አርባ ምንጭ የት ልጎብኝ?",
+    "source_ids": "S054;S044"
+  },
+  {
+    "entry_id": "KB009",
+    "entity_id": "arba_minch",
+    "intent": "tourist_activities",
+    "action": "revised",
+    "old_record_type": "fact",
+    "record_type": "fact",
+    "canonical_question_am": "አርባ ምንጭ ምን ማድረግ እችላለሁ?",
+    "source_ids": "S054"
+  },
+  {
+    "entry_id": "KB030",
+    "entity_id": "bahir_dar",
+    "intent": "tourist_attractions",
+    "action": "revised",
+    "old_record_type": "fact",
+    "record_type": "fact",
+    "canonical_question_am": "ባሕር ዳር ምን ልይ?",
+    "source_ids": "S051;S084"
+  },
+  {
+    "entry_id": "KB034",
+    "entity_id": "axum",
+    "intent": "tourist_attractions",
+    "action": "revised",
+    "old_record_type": "fact",
+    "record_type": "fact",
+    "canonical_question_am": "አክሱም ምን ልጎብኝ?",
+    "source_ids": "S087;S041"
+  },
+  {
+    "entry_id": "KB037",
+    "entity_id": "addis_ababa",
+    "intent": "tourist_attractions",
+    "action": "revised",
+    "old_record_type": "fact",
+    "record_type": "fact",
+    "canonical_question_am": "አዲስ አበባ ምን ሙዚየሞች አሉ?",
+    "source_ids": "S072;S073;S074;S021"
+  },
+  {
+    "entry_id": "KB040",
+    "entity_id": "bishoftu",
+    "intent": "tourist_attractions",
+    "action": "revised",
+    "old_record_type": "fact",
+    "record_type": "fact",
+    "canonical_question_am": "ቢሾፍቱ ምን ሐይቆች አሏት?",
+    "source_ids": "S050"
+  },
+  {
+    "entry_id": "KB148",
+    "entity_id": "gondar",
+    "intent": "accommodation",
+    "action": "revised",
+    "old_record_type": "fallback",
+    "record_type": "fact",
+    "canonical_question_am": "በጎንደር የት ማረፍ እችላለሁ?",
+    "source_ids": "S086"
+  },
+  {
+    "entry_id": "KB167",
+    "entity_id": "simien",
+    "intent": "opening_hours",
+    "action": "revised",
+    "old_record_type": "fallback",
+    "record_type": "conditional_guidance",
+    "canonical_question_am": "የየሰሜን ተራሮች መስህቦች መክፈቻ ሰዓት ስንት ነው?",
+    "source_ids": "S080"
+  },
+  {
+    "entry_id": "KB139",
+    "entity_id": "hawassa",
+    "intent": "travel_budget",
+    "action": "revised",
+    "old_record_type": "fallback",
+    "record_type": "conditional_guidance",
+    "canonical_question_am": "ወደ ሐዋሳ የጉዞ በጀት ስንት ነው?",
+    "source_ids": "S081;S045"
+  },
+  {
+    "entry_id": "KB134",
+    "entity_id": "addis_ababa",
+    "intent": "travel_budget",
+    "action": "revised",
+    "old_record_type": "fallback",
+    "record_type": "conditional_guidance",
+    "canonical_question_am": "ወደ አዲስ አበባ የጉዞ በጀት ስንት ነው?",
+    "source_ids": "S072;S073;S074"
+  },
+  {
+    "entry_id": "KB168",
+    "entity_id": "simien",
+    "intent": "travel_budget",
+    "action": "revised",
+    "old_record_type": "fallback",
+    "record_type": "conditional_guidance",
+    "canonical_question_am": "ወደ የሰሜን ተራሮች የጉዞ በጀት ስንት ነው?",
+    "source_ids": "S078;S079"
+  },
+  {
+    "entry_id": "KB172",
+    "entity_id": "bale_mountains",
+    "intent": "travel_budget",
+    "action": "revised",
+    "old_record_type": "fallback",
+    "record_type": "conditional_guidance",
+    "canonical_question_am": "ወደ የባሌ ተራሮች የጉዞ በጀት ስንት ነው?",
+    "source_ids": "S076"
+  },
+  {
+    "entry_id": "KB004",
+    "entity_id": "bale_mountains",
+    "intent": "best_time_to_visit",
+    "action": "revised",
+    "old_record_type": "fact",
+    "record_type": "fact",
+    "canonical_question_am": "ባሌን መቼ ልጎብኝ?",
+    "source_ids": "S077;S008"
+  },
+  {
+    "entry_id": "KB133",
+    "entity_id": "addis_ababa",
+    "intent": "itinerary_planning",
+    "action": "revised",
+    "old_record_type": "conditional_guidance",
+    "record_type": "conditional_guidance",
+    "canonical_question_am": "ለአዲስ አበባ ጉብኝት የጉዞ ዕቅድ እፈልጋለሁ።",
+    "source_ids": "S072;S074;S073"
+  },
+  {
+    "entry_id": "KB136",
+    "entity_id": "hawassa",
+    "intent": "itinerary_planning",
+    "action": "revised",
+    "old_record_type": "conditional_guidance",
+    "record_type": "conditional_guidance",
+    "canonical_question_am": "ለሐዋሳ ጉብኝት የጉዞ ዕቅድ እፈልጋለሁ።",
+    "source_ids": "S045"
+  },
+  {
+    "entry_id": "KB142",
+    "entity_id": "harar",
+    "intent": "itinerary_planning",
+    "action": "revised",
+    "old_record_type": "conditional_guidance",
+    "record_type": "conditional_guidance",
+    "canonical_question_am": "ለሐረር ጉብኝት የጉዞ ዕቅድ እፈልጋለሁ።",
+    "source_ids": "S057;S039"
+  },
+  {
+    "entry_id": "KB151",
+    "entity_id": "bahir_dar",
+    "intent": "itinerary_planning",
+    "action": "revised",
+    "old_record_type": "conditional_guidance",
+    "record_type": "conditional_guidance",
+    "canonical_question_am": "ለባሕር ዳር ጉብኝት የጉዞ ዕቅድ እፈልጋለሁ።",
+    "source_ids": "S051;S084"
+  },
+  {
+    "entry_id": "KB158",
+    "entity_id": "arba_minch",
+    "intent": "itinerary_planning",
+    "action": "revised",
+    "old_record_type": "conditional_guidance",
+    "record_type": "conditional_guidance",
+    "canonical_question_am": "ለአርባ ምንጭ ጉብኝት የጉዞ ዕቅድ እፈልጋለሁ።",
+    "source_ids": "S054"
+  },
+  {
+    "entry_id": "KB180",
+    "entity_id": "hawassa",
+    "intent": "historical_information",
+    "action": "added",
+    "old_record_type": null,
+    "record_type": "fact",
+    "canonical_question_am": "የሐዋሳ ታሪክ ምንድን ነው?",
+    "source_ids": "S083"
+  },
+  {
+    "entry_id": "KB181",
+    "entity_id": "addis_ababa",
+    "intent": "festival_information",
+    "action": "added",
+    "old_record_type": null,
+    "record_type": "fact",
+    "canonical_question_am": "በአዲስ አበባ ምን በዓላት ይከበራሉ?",
+    "source_ids": "S032;S033;S030"
+  },
+  {
+    "entry_id": "KB182",
+    "entity_id": "addis_ababa",
+    "intent": "transportation",
+    "action": "added",
+    "old_record_type": null,
+    "record_type": "fact",
+    "canonical_question_am": "ከቢሾፍቱ ወደ አዲስ አበባ እንዴት መሄድ እችላለሁ?",
+    "source_ids": "S050"
+  },
+  {
+    "entry_id": "KB183",
+    "entity_id": "addis_ababa",
+    "intent": "transportation",
+    "action": "added",
+    "old_record_type": null,
+    "record_type": "fact",
+    "canonical_question_am": "ከአርባ ምንጭ ወደ አዲስ አበባ እንዴት መሄድ እችላለሁ?",
+    "source_ids": "S054;S082"
+  },
+  {
+    "entry_id": "KB184",
+    "entity_id": "addis_ababa",
+    "intent": "transportation",
+    "action": "added",
+    "old_record_type": null,
+    "record_type": "fact",
+    "canonical_question_am": "ከባሕር ዳር ወደ አዲስ አበባ እንዴት መሄድ እችላለሁ?",
+    "source_ids": "S084;S051"
+  },
+  {
+    "entry_id": "KB185",
+    "entity_id": "addis_ababa",
+    "intent": "transportation",
+    "action": "added",
+    "old_record_type": null,
+    "record_type": "fact",
+    "canonical_question_am": "ከሐረር ወደ አዲስ አበባ እንዴት መሄድ እችላለሁ?",
+    "source_ids": "S057"
+  },
+  {
+    "entry_id": "KB186",
+    "entity_id": "addis_ababa",
+    "intent": "transportation",
+    "action": "added",
+    "old_record_type": null,
+    "record_type": "fact",
+    "canonical_question_am": "ከላሊበላ ወደ አዲስ አበባ እንዴት መሄድ እችላለሁ?",
+    "source_ids": "S085;S003"
+  },
+  {
+    "entry_id": "KB187",
+    "entity_id": "addis_ababa",
+    "intent": "transportation",
+    "action": "added",
+    "old_record_type": null,
+    "record_type": "fact",
+    "canonical_question_am": "ከጎንደር ወደ አዲስ አበባ እንዴት መሄድ እችላለሁ?",
+    "source_ids": "S086;S060"
+  },
+  {
+    "entry_id": "KB188",
+    "entity_id": "addis_ababa",
+    "intent": "transportation",
+    "action": "added",
+    "old_record_type": null,
+    "record_type": "fact",
+    "canonical_question_am": "ከአክሱም ወደ አዲስ አበባ እንዴት መሄድ እችላለሁ?",
+    "source_ids": "S087"
+  }
+]

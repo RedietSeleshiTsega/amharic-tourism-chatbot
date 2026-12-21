@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "notes": "Keys reuse the existing intent taxonomy. Variants within a concept count once. Strong terms are retrieval cues, never verified labels. Destination identifiers come only from destination_aliases.json.",
+  "defaults": {"high_threshold": 3, "borderline_threshold": 2, "context_cap": 1},
+  "ambiguous_aliases": ["ethiopia", "addis", "epiphany", "ከተራ", "መስቀል", "coffee", "ቡና", "ፊቼ", "fichee"],
+  "categories": {
+    "tourist_attractions": [
+      {"concept": "tourism", "weight": 3, "strong": true, "variants": ["ቱሪዝም", "ቱሪስት", "ቱሪስቶች", "tourism", "tourist", "tourists", "sightseeing"]},
+      {"concept": "heritage_site", "weight": 3, "strong": true, "variants": ["የቅርስ ቦታ", "የዓለም ቅርስ", "የአለም ቅርስ", "world heritage", "heritage site", "rock hewn churches", "rock-hewn churches", "ውቅር አብያተ ክርስቲያናት"]},
+      {"concept": "museum", "weight": 3, "strong": true, "variants": ["ሙዚየም", "ሙዚየሞች", "ሙዜም", "museum", "museums"]},
+      {"concept": "natural_attraction", "weight": 3, "strong": true, "variants": ["ብሔራዊ ፓርክ", "ብሄራዊ ፓርክ", "national park", "የተፈጥሮ መስህብ", "natural attraction", "ፏፏቴ", "ፏፏቴዎች", "waterfall", "waterfalls", "hot spring", "ፍል ውሃ"]}
+    ],
+    "accommodation": [
+      {"concept": "lodging", "weight": 3, "strong": true, "variants": ["ሆቴል", "ሆቴሎች", "ሆቴሉ", "hotel", "hotels", "ማረፊያ", "እንግዳ ማረፊያ", "guesthouse", "guest house", "lodge", "accommodation"]}
+    ],
+    "transportation": [
+      {"concept": "transport", "weight": 2, "strong": false, "variants": ["መጓጓዣ", "ማጓጓዣ", "አውቶቡስ", "አውቶቡሶች", "ታክሲ", "ባቡር", "አውሮፕላን", "bus", "taxi", "train", "flight", "transport"]},
+      {"concept": "tourist_transport", "weight": 3, "strong": true, "variants": ["car rental", "የመኪና ኪራይ", "airport transfer", "tour bus"]}
+    ],
+    "historical_information": [
+      {"concept": "history", "weight": 1, "strong": false, "variants": ["ታሪክ", "ታሪካዊ", "history", "historical"]},
+      {"concept": "historic_monument", "weight": 3, "strong": true, "variants": ["ሀውልት", "ሐውልት", "ሀውልቶች", "ሐውልቶች", "obelisk", "monument", "castle", "ቤተ መንግሥት", "ቤተ መንግስት"]}
+    ],
+    "cultural_information": [
+      {"concept": "culture", "weight": 1, "strong": false, "variants": ["ባህል", "ባሕል", "ባህላዊ", "ባሕላዊ", "ቅርስ", "heritage", "culture", "cultural", "tradition", "customs"]},
+      {"concept": "cultural_visit", "weight": 2, "strong": false, "variants": ["cultural tour", "የባህል ጉብኝት", "coffee ceremony", "የቡና ሥነ ሥርዓት", "የቡና ስነ ስርአት"]}
+    ],
+    "festival_information": [
+      {"concept": "festival", "weight": 2, "strong": false, "variants": ["ፌስቲቫል", "ፌስቲቫሎች", "በዓል", "በአል", "festival", "festivals", "celebration"]}
+    ],
+    "tourist_activities": [
+      {"concept": "visit", "weight": 2, "strong": false, "variants": ["ጉብኝት", "ጉብኝቶች", "መጎብኘት", "ጎብኝ", "visit", "visiting", "tour", "tours"]},
+      {"concept": "outdoor_activity", "weight": 2, "strong": false, "variants": ["hiking", "trekking", "camping", "birdwatching", "bird watching", "boat trip", "የእግር ጉዞ", "የጀልባ ጉዞ", "የአእዋፍ እይታ"]}
+    ],
+    "entrance_fee": [
+      {"concept": "admission", "weight": 3, "strong": true, "variants": ["የመግቢያ ክፍያ", "መግቢያ ዋጋ", "entrance fee", "entry fee", "admission fee", "admission ticket"]}
+    ],
+    "travel_budget": [
+      {"concept": "trip_cost", "weight": 3, "strong": true, "variants": ["የጉዞ ወጪ", "የጉዞ በጀት", "travel cost", "travel budget", "trip cost", "tour price"]},
+      {"concept": "price", "weight": 1, "strong": false, "variants": ["ዋጋ", "ወጪ", "በጀት", "price", "cost", "budget"]}
+    ],
+    "visa_information": [
+      {"concept": "visa", "weight": 3, "strong": true, "variants": ["ቪዛ", "ቪሳ", "visa", "visas", "e-visa", "evisa", "entry requirements", "የመግቢያ መስፈርቶች"]}
+    ],
+    "traditional_food": [
+      {"concept": "food", "weight": 1, "strong": false, "variants": ["ምግብ", "ምግቦች", "መጠጥ", "food", "cuisine", "restaurant", "ሬስቶራንት"]},
+      {"concept": "traditional_meal", "weight": 2, "strong": false, "variants": ["traditional food", "ባህላዊ ምግብ", "ባሕላዊ ምግብ"]}
+    ],
+    "travel_safety": [
+      {"concept": "travel_safety", "weight": 3, "strong": true, "variants": ["የጉዞ ደህንነት", "የጉዞ ጥንቃቄ", "travel safety", "travel advisory", "safe to visit", "tourist safety"]},
+      {"concept": "safety", "weight": 1, "strong": false, "variants": ["ደህንነት", "ጥንቃቄ", "safety", "security"]}
+    ],
+    "opening_hours": [
+      {"concept": "opening_hours", "weight": 3, "strong": true, "variants": ["የመክፈቻ ሰዓት", "የመዝጊያ ሰዓት", "የመክፈቻ ሰአት", "opening hours", "closing time", "visiting hours"]}
+    ],
+    "itinerary_planning": [
+      {"concept": "itinerary", "weight": 3, "strong": true, "variants": ["የጉዞ እቅድ", "የጉዞ ዕቅድ", "የጉብኝት መርሃ ግብር", "itinerary", "itineraries", "travel plan", "trip planning"]}
+    ],
+    "best_time_to_visit": [
+      {"concept": "visit_season", "weight": 3, "strong": true, "variants": ["best time to visit", "best season to visit", "ለመጎብኘት ምቹ ጊዜ", "የጉብኝት ወቅት"]}
+    ],
+    "location_information": [
+      {"concept": "generic_geography", "weight": 1, "strong": false, "variants": ["አገር", "ሀገር", "ሐገር", "country", "ethiopia", "ኢትዮጵያ"]}
+    ]
+  }
+}

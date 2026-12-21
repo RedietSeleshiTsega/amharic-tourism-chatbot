@@ -1,0 +1,28 @@
+{
+  "previous_records": 179,
+  "records": 188,
+  "revised_records": 35,
+  "added_records": 9,
+  "previous_record_types": {
+    "fact": 100,
+    "clarification": 5,
+    "conditional_guidance": 20,
+    "fallback": 51,
+    "dialogue": 3
+  },
+  "final_record_types": {
+    "fact": 114,
+    "clarification": 4,
+    "conditional_guidance": 26,
+    "fallback": 41,
+    "dialogue": 3
+  },
+  "source_count": 89,
+  "model_sha256": "288a29119fb8ac754cab0fc1564366e9ff401e49bca1ae372f6f2cfdd4303fae",
+  "metadata_sha256": "1ed0612663519adcbdae61c6fba67ebd1c87a00bcdfc5c7986f295df9aa91d63",
+  "v3_kb_sha256": "cb8a7e9155970954c293399660a4f694e6d76a243620f908536b5591d9994f50",
+  "model_retrained": false,
+  "human_language_review_completed": false,
+  "independent_factual_review_completed": false,
+  "note": "Published reference figures may be undated or stale; no live prices, schedules or safety guarantees."
+}

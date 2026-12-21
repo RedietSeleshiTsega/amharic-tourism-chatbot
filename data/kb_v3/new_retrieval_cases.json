@@ -1,0 +1,1045 @@
+{
+  "scope": "Direct lookup regression checks for new records; not independent accuracy or factual review.",
+  "cases": [
+    {
+      "id": "V3-KB076",
+      "intent": "location_information",
+      "entity": "addis_ababa",
+      "origin": null,
+      "entry": "KB076",
+      "status": "answer",
+      "question": "አዲስ አበባ የት ነው?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB077",
+      "intent": "location_information",
+      "entity": "bishoftu",
+      "origin": null,
+      "entry": "KB077",
+      "status": "answer",
+      "question": "ቢሾፍቱ የት ነው?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB078",
+      "intent": "location_information",
+      "entity": "bahir_dar",
+      "origin": null,
+      "entry": "KB078",
+      "status": "answer",
+      "question": "ባሕር ዳር የት ነው?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB079",
+      "intent": "location_information",
+      "entity": "gondar",
+      "origin": null,
+      "entry": "KB079",
+      "status": "answer",
+      "question": "ጎንደር የት ነው?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB080",
+      "intent": "location_information",
+      "entity": "axum",
+      "origin": null,
+      "entry": "KB080",
+      "status": "answer",
+      "question": "አክሱም የት ነው?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB081",
+      "intent": "location_information",
+      "entity": "lalibela",
+      "origin": null,
+      "entry": "KB081",
+      "status": "answer",
+      "question": "ላሊበላ የት ነው?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB082",
+      "intent": "location_information",
+      "entity": "simien",
+      "origin": null,
+      "entry": "KB082",
+      "status": "answer",
+      "question": "የሰሜን ተራሮች የት ነው?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB083",
+      "intent": "historical_information",
+      "entity": "bahir_dar",
+      "origin": null,
+      "entry": "KB083",
+      "status": "answer",
+      "question": "የባሕር ዳር ታሪክ ምንድን ነው?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB084",
+      "intent": "historical_information",
+      "entity": "arba_minch",
+      "origin": null,
+      "entry": "KB084",
+      "status": "answer",
+      "question": "የአርባ ምንጭ ታሪክ ምንድን ነው?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB085",
+      "intent": "historical_information",
+      "entity": "bishoftu",
+      "origin": null,
+      "entry": "KB085",
+      "status": "answer",
+      "question": "የቢሾፍቱ ታሪክ ምንድን ነው?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB086",
+      "intent": "cultural_information",
+      "entity": "lalibela",
+      "origin": null,
+      "entry": "KB086",
+      "status": "answer",
+      "question": "የላሊበላ ባህል ምንድን ነው?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB087",
+      "intent": "cultural_information",
+      "entity": "axum",
+      "origin": null,
+      "entry": "KB087",
+      "status": "answer",
+      "question": "የአክሱም ባህል ምንድን ነው?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB088",
+      "intent": "cultural_information",
+      "entity": "hawassa",
+      "origin": null,
+      "entry": "KB088",
+      "status": "answer",
+      "question": "የሐዋሳ ባህል ምንድን ነው?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB089",
+      "intent": "cultural_information",
+      "entity": "bishoftu",
+      "origin": null,
+      "entry": "KB089",
+      "status": "answer",
+      "question": "የቢሾፍቱ ባህል ምንድን ነው?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB090",
+      "intent": "cultural_information",
+      "entity": "bahir_dar",
+      "origin": null,
+      "entry": "KB090",
+      "status": "answer",
+      "question": "የባሕር ዳር ባህል ምንድን ነው?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB091",
+      "intent": "cultural_information",
+      "entity": "addis_ababa",
+      "origin": null,
+      "entry": "KB091",
+      "status": "answer",
+      "question": "የአዲስ አበባ ባህል ምንድን ነው?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB092",
+      "intent": "tourist_activities",
+      "entity": "harar",
+      "origin": null,
+      "entry": "KB092",
+      "status": "answer",
+      "question": "በሐረር ምን ማድረግ እችላለሁ?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB093",
+      "intent": "tourist_activities",
+      "entity": "lalibela",
+      "origin": null,
+      "entry": "KB093",
+      "status": "answer",
+      "question": "በላሊበላ ምን ማድረግ እችላለሁ?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB094",
+      "intent": "tourist_activities",
+      "entity": "gondar",
+      "origin": null,
+      "entry": "KB094",
+      "status": "answer",
+      "question": "በጎንደር ምን ማድረግ እችላለሁ?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB095",
+      "intent": "tourist_activities",
+      "entity": "axum",
+      "origin": null,
+      "entry": "KB095",
+      "status": "answer",
+      "question": "በአክሱም ምን ማድረግ እችላለሁ?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB096",
+      "intent": "tourist_activities",
+      "entity": "danakil",
+      "origin": null,
+      "entry": "KB096",
+      "status": "answer",
+      "question": "በዳናክል ምን ማድረግ እችላለሁ?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB097",
+      "intent": "festival_information",
+      "entity": "gondar",
+      "origin": null,
+      "entry": "KB097",
+      "status": "answer",
+      "question": "በጎንደር ምን በዓል ይከበራል?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB098",
+      "intent": "festival_information",
+      "entity": "axum",
+      "origin": null,
+      "entry": "KB098",
+      "status": "answer",
+      "question": "በአክሱም ምን በዓል ይከበራል?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB099",
+      "intent": "festival_information",
+      "entity": "hawassa",
+      "origin": null,
+      "entry": "KB099",
+      "status": "answer",
+      "question": "በሐዋሳ ምን በዓል ይከበራል?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB100",
+      "intent": "festival_information",
+      "entity": "bishoftu",
+      "origin": null,
+      "entry": "KB100",
+      "status": "answer",
+      "question": "በቢሾፍቱ ምን በዓል ይከበራል?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB101",
+      "intent": "festival_information",
+      "entity": "bahir_dar",
+      "origin": null,
+      "entry": "KB101",
+      "status": "answer",
+      "question": "በባሕር ዳር ምን በዓል ይከበራል?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB102",
+      "intent": "accommodation",
+      "entity": "bishoftu",
+      "origin": null,
+      "entry": "KB102",
+      "status": "answer",
+      "question": "በቢሾፍቱ የት ማረፍ እችላለሁ?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB103",
+      "intent": "accommodation",
+      "entity": "simien",
+      "origin": null,
+      "entry": "KB103",
+      "status": "answer",
+      "question": "በየሰሜን ተራሮች የት ማረፍ እችላለሁ?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB104",
+      "intent": "transportation",
+      "entity": "hawassa",
+      "origin": "addis_ababa",
+      "entry": "KB104",
+      "status": "answer",
+      "question": "ከአዲስ አበባ ወደ ሐዋሳ እንዴት መሄድ እችላለሁ?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB105",
+      "intent": "transportation",
+      "entity": "addis_ababa",
+      "origin": "hawassa",
+      "entry": "KB105",
+      "status": "answer",
+      "question": "ከሐዋሳ ወደ አዲስ አበባ እንዴት መሄድ እችላለሁ?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB106",
+      "intent": "transportation",
+      "entity": "arba_minch",
+      "origin": "addis_ababa",
+      "entry": "KB106",
+      "status": "answer",
+      "question": "ከአዲስ አበባ ወደ አርባ ምንጭ እንዴት መሄድ እችላለሁ?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB107",
+      "intent": "transportation",
+      "entity": "bahir_dar",
+      "origin": "addis_ababa",
+      "entry": "KB107",
+      "status": "answer",
+      "question": "ከአዲስ አበባ ወደ ባሕር ዳር እንዴት መሄድ እችላለሁ?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB108",
+      "intent": "transportation",
+      "entity": "gondar",
+      "origin": "addis_ababa",
+      "entry": "KB108",
+      "status": "answer",
+      "question": "ከአዲስ አበባ ወደ ጎንደር እንዴት መሄድ እችላለሁ?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB109",
+      "intent": "transportation",
+      "entity": "axum",
+      "origin": "addis_ababa",
+      "entry": "KB109",
+      "status": "answer",
+      "question": "ከአዲስ አበባ ወደ አክሱም እንዴት መሄድ እችላለሁ?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB110",
+      "intent": "transportation",
+      "entity": "harar",
+      "origin": "addis_ababa",
+      "entry": "KB110",
+      "status": "answer",
+      "question": "ከአዲስ አበባ ወደ ሐረር እንዴት መሄድ እችላለሁ?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB111",
+      "intent": "transportation",
+      "entity": "bishoftu",
+      "origin": "addis_ababa",
+      "entry": "KB111",
+      "status": "answer",
+      "question": "ከአዲስ አበባ ወደ ቢሾፍቱ እንዴት መሄድ እችላለሁ?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB112",
+      "intent": "transportation",
+      "entity": "bale_mountains",
+      "origin": "addis_ababa",
+      "entry": "KB112",
+      "status": "answer",
+      "question": "ከአዲስ አበባ ወደ የባሌ ተራሮች እንዴት መሄድ እችላለሁ?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB113",
+      "intent": "transportation",
+      "entity": "simien",
+      "origin": "addis_ababa",
+      "entry": "KB113",
+      "status": "answer",
+      "question": "ከአዲስ አበባ ወደ የሰሜን ተራሮች እንዴት መሄድ እችላለሁ?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB114",
+      "intent": "transportation",
+      "entity": "simien",
+      "origin": "gondar",
+      "entry": "KB114",
+      "status": "answer",
+      "question": "ከጎንደር ወደ የሰሜን ተራሮች እንዴት መሄድ እችላለሁ?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB115",
+      "intent": "transportation",
+      "entity": "danakil",
+      "origin": "addis_ababa",
+      "entry": "KB115",
+      "status": "answer",
+      "question": "ከአዲስ አበባ ወደ ዳናክል እንዴት መሄድ እችላለሁ?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB116",
+      "intent": "best_time_to_visit",
+      "entity": "addis_ababa",
+      "origin": null,
+      "entry": "KB116",
+      "status": "answer",
+      "question": "አዲስ አበባን ለመጎብኘት ተስማሚ ጊዜ መቼ ነው?",
+      "record_type": "conditional_guidance"
+    },
+    {
+      "id": "V3-KB117",
+      "intent": "best_time_to_visit",
+      "entity": "bishoftu",
+      "origin": null,
+      "entry": "KB117",
+      "status": "answer",
+      "question": "ቢሾፍቱን ለመጎብኘት ተስማሚ ጊዜ መቼ ነው?",
+      "record_type": "conditional_guidance"
+    },
+    {
+      "id": "V3-KB118",
+      "intent": "best_time_to_visit",
+      "entity": "gondar",
+      "origin": null,
+      "entry": "KB118",
+      "status": "answer",
+      "question": "ጎንደርን ለመጎብኘት ተስማሚ ጊዜ መቼ ነው?",
+      "record_type": "conditional_guidance"
+    },
+    {
+      "id": "V3-KB119",
+      "intent": "best_time_to_visit",
+      "entity": "bahir_dar",
+      "origin": null,
+      "entry": "KB119",
+      "status": "answer",
+      "question": "ባሕር ዳርን ለመጎብኘት ተስማሚ ጊዜ መቼ ነው?",
+      "record_type": "conditional_guidance"
+    },
+    {
+      "id": "V3-KB120",
+      "intent": "best_time_to_visit",
+      "entity": "lalibela",
+      "origin": null,
+      "entry": "KB120",
+      "status": "answer",
+      "question": "ላሊበላን ለመጎብኘት ተስማሚ ጊዜ መቼ ነው?",
+      "record_type": "conditional_guidance"
+    },
+    {
+      "id": "V3-KB121",
+      "intent": "best_time_to_visit",
+      "entity": "axum",
+      "origin": null,
+      "entry": "KB121",
+      "status": "answer",
+      "question": "አክሱምን ለመጎብኘት ተስማሚ ጊዜ መቼ ነው?",
+      "record_type": "conditional_guidance"
+    },
+    {
+      "id": "V3-KB122",
+      "intent": "best_time_to_visit",
+      "entity": "harar",
+      "origin": null,
+      "entry": "KB122",
+      "status": "answer",
+      "question": "ሐረርን ለመጎብኘት ተስማሚ ጊዜ መቼ ነው?",
+      "record_type": "conditional_guidance"
+    },
+    {
+      "id": "V3-KB123",
+      "intent": "best_time_to_visit",
+      "entity": "simien",
+      "origin": null,
+      "entry": "KB123",
+      "status": "answer",
+      "question": "የሰሜን ተራሮችን ለመጎብኘት ተስማሚ ጊዜ መቼ ነው?",
+      "record_type": "conditional_guidance"
+    },
+    {
+      "id": "V3-KB124",
+      "intent": "accommodation",
+      "entity": "addis_ababa",
+      "origin": null,
+      "entry": "KB124",
+      "status": "answer",
+      "question": "በአዲስ አበባ የት ማረፍ እችላለሁ?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB125",
+      "intent": "accommodation",
+      "entity": "arba_minch",
+      "origin": null,
+      "entry": "KB125",
+      "status": "answer",
+      "question": "በአርባ ምንጭ የት ማረፍ እችላለሁ?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB126",
+      "intent": "accommodation",
+      "entity": "harar",
+      "origin": null,
+      "entry": "KB126",
+      "status": "answer",
+      "question": "በሐረር የት ማረፍ እችላለሁ?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB127",
+      "intent": "accommodation",
+      "entity": "lalibela",
+      "origin": null,
+      "entry": "KB127",
+      "status": "answer",
+      "question": "በላሊበላ የት ማረፍ እችላለሁ?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB128",
+      "intent": "accommodation",
+      "entity": "bale_mountains",
+      "origin": null,
+      "entry": "KB128",
+      "status": "answer",
+      "question": "በየባሌ ተራሮች የት ማረፍ እችላለሁ?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB129",
+      "intent": "festival_information",
+      "entity": "lalibela",
+      "origin": null,
+      "entry": "KB129",
+      "status": "answer",
+      "question": "በላሊበላ ምን በዓል ይከበራል?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB130",
+      "intent": "festival_information",
+      "entity": "harar",
+      "origin": null,
+      "entry": "KB130",
+      "status": "answer",
+      "question": "በሐረር ምን በዓል ይከበራል?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB131",
+      "intent": "traditional_food",
+      "entity": "hawassa",
+      "origin": null,
+      "entry": "KB131",
+      "status": "answer",
+      "question": "በሐዋሳ ምን ባህላዊ ምግብ አለ?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB132",
+      "intent": "traditional_food",
+      "entity": "addis_ababa",
+      "origin": null,
+      "entry": "KB132",
+      "status": "answer",
+      "question": "በአዲስ አበባ ምን ባህላዊ ምግብ አለ?",
+      "record_type": "fact"
+    },
+    {
+      "id": "V3-KB133",
+      "intent": "itinerary_planning",
+      "entity": "addis_ababa",
+      "origin": null,
+      "entry": "KB133",
+      "status": "answer",
+      "question": "ለአዲስ አበባ ጉብኝት የጉዞ ዕቅድ እፈልጋለሁ።",
+      "record_type": "conditional_guidance"
+    },
+    {
+      "id": "V3-KB134",
+      "intent": "travel_budget",
+      "entity": "addis_ababa",
+      "origin": null,
+      "entry": "KB134",
+      "status": "fallback",
+      "question": "ወደ አዲስ አበባ የጉዞ በጀት ስንት ነው?",
+      "record_type": "fallback"
+    },
+    {
+      "id": "V3-KB135",
+      "intent": "travel_safety",
+      "entity": "addis_ababa",
+      "origin": null,
+      "entry": "KB135",
+      "status": "fallback",
+      "question": "ወደ አዲስ አበባ መጓዝ ደህንነቱ የተጠበቀ ነው?",
+      "record_type": "fallback"
+    },
+    {
+      "id": "V3-KB136",
+      "intent": "itinerary_planning",
+      "entity": "hawassa",
+      "origin": null,
+      "entry": "KB136",
+      "status": "answer",
+      "question": "ለሐዋሳ ጉብኝት የጉዞ ዕቅድ እፈልጋለሁ።",
+      "record_type": "conditional_guidance"
+    },
+    {
+      "id": "V3-KB137",
+      "intent": "entrance_fee",
+      "entity": "hawassa",
+      "origin": null,
+      "entry": "KB137",
+      "status": "fallback",
+      "question": "በሐዋሳ የመግቢያ ክፍያ ስንት ነው?",
+      "record_type": "fallback"
+    },
+    {
+      "id": "V3-KB138",
+      "intent": "opening_hours",
+      "entity": "hawassa",
+      "origin": null,
+      "entry": "KB138",
+      "status": "fallback",
+      "question": "የሐዋሳ መስህቦች መክፈቻ ሰዓት ስንት ነው?",
+      "record_type": "fallback"
+    },
+    {
+      "id": "V3-KB139",
+      "intent": "travel_budget",
+      "entity": "hawassa",
+      "origin": null,
+      "entry": "KB139",
+      "status": "fallback",
+      "question": "ወደ ሐዋሳ የጉዞ በጀት ስንት ነው?",
+      "record_type": "fallback"
+    },
+    {
+      "id": "V3-KB140",
+      "intent": "travel_safety",
+      "entity": "hawassa",
+      "origin": null,
+      "entry": "KB140",
+      "status": "fallback",
+      "question": "ወደ ሐዋሳ መጓዝ ደህንነቱ የተጠበቀ ነው?",
+      "record_type": "fallback"
+    },
+    {
+      "id": "V3-KB141",
+      "intent": "best_time_to_visit",
+      "entity": "hawassa",
+      "origin": null,
+      "entry": "KB141",
+      "status": "fallback",
+      "question": "ሐዋሳን ለመጎብኘት ተስማሚ ጊዜ መቼ ነው?",
+      "record_type": "fallback"
+    },
+    {
+      "id": "V3-KB142",
+      "intent": "itinerary_planning",
+      "entity": "harar",
+      "origin": null,
+      "entry": "KB142",
+      "status": "answer",
+      "question": "ለሐረር ጉብኝት የጉዞ ዕቅድ እፈልጋለሁ።",
+      "record_type": "conditional_guidance"
+    },
+    {
+      "id": "V3-KB143",
+      "intent": "travel_budget",
+      "entity": "harar",
+      "origin": null,
+      "entry": "KB143",
+      "status": "fallback",
+      "question": "ወደ ሐረር የጉዞ በጀት ስንት ነው?",
+      "record_type": "fallback"
+    },
+    {
+      "id": "V3-KB144",
+      "intent": "travel_safety",
+      "entity": "harar",
+      "origin": null,
+      "entry": "KB144",
+      "status": "fallback",
+      "question": "ወደ ሐረር መጓዝ ደህንነቱ የተጠበቀ ነው?",
+      "record_type": "fallback"
+    },
+    {
+      "id": "V3-KB145",
+      "intent": "itinerary_planning",
+      "entity": "lalibela",
+      "origin": null,
+      "entry": "KB145",
+      "status": "answer",
+      "question": "ለላሊበላ ጉብኝት የጉዞ ዕቅድ እፈልጋለሁ።",
+      "record_type": "conditional_guidance"
+    },
+    {
+      "id": "V3-KB146",
+      "intent": "travel_budget",
+      "entity": "lalibela",
+      "origin": null,
+      "entry": "KB146",
+      "status": "fallback",
+      "question": "ወደ ላሊበላ የጉዞ በጀት ስንት ነው?",
+      "record_type": "fallback"
+    },
+    {
+      "id": "V3-KB147",
+      "intent": "travel_safety",
+      "entity": "lalibela",
+      "origin": null,
+      "entry": "KB147",
+      "status": "fallback",
+      "question": "ወደ ላሊበላ መጓዝ ደህንነቱ የተጠበቀ ነው?",
+      "record_type": "fallback"
+    },
+    {
+      "id": "V3-KB148",
+      "intent": "accommodation",
+      "entity": "gondar",
+      "origin": null,
+      "entry": "KB148",
+      "status": "fallback",
+      "question": "በጎንደር የት ማረፍ እችላለሁ?",
+      "record_type": "fallback"
+    },
+    {
+      "id": "V3-KB149",
+      "intent": "travel_budget",
+      "entity": "gondar",
+      "origin": null,
+      "entry": "KB149",
+      "status": "fallback",
+      "question": "ወደ ጎንደር የጉዞ በጀት ስንት ነው?",
+      "record_type": "fallback"
+    },
+    {
+      "id": "V3-KB150",
+      "intent": "travel_safety",
+      "entity": "gondar",
+      "origin": null,
+      "entry": "KB150",
+      "status": "fallback",
+      "question": "ወደ ጎንደር መጓዝ ደህንነቱ የተጠበቀ ነው?",
+      "record_type": "fallback"
+    },
+    {
+      "id": "V3-KB151",
+      "intent": "itinerary_planning",
+      "entity": "bahir_dar",
+      "origin": null,
+      "entry": "KB151",
+      "status": "answer",
+      "question": "ለባሕር ዳር ጉብኝት የጉዞ ዕቅድ እፈልጋለሁ።",
+      "record_type": "conditional_guidance"
+    },
+    {
+      "id": "V3-KB152",
+      "intent": "travel_budget",
+      "entity": "bahir_dar",
+      "origin": null,
+      "entry": "KB152",
+      "status": "fallback",
+      "question": "ወደ ባሕር ዳር የጉዞ በጀት ስንት ነው?",
+      "record_type": "fallback"
+    },
+    {
+      "id": "V3-KB153",
+      "intent": "travel_safety",
+      "entity": "bahir_dar",
+      "origin": null,
+      "entry": "KB153",
+      "status": "fallback",
+      "question": "ወደ ባሕር ዳር መጓዝ ደህንነቱ የተጠበቀ ነው?",
+      "record_type": "fallback"
+    },
+    {
+      "id": "V3-KB154",
+      "intent": "itinerary_planning",
+      "entity": "axum",
+      "origin": null,
+      "entry": "KB154",
+      "status": "answer",
+      "question": "ለአክሱም ጉብኝት የጉዞ ዕቅድ እፈልጋለሁ።",
+      "record_type": "conditional_guidance"
+    },
+    {
+      "id": "V3-KB155",
+      "intent": "accommodation",
+      "entity": "axum",
+      "origin": null,
+      "entry": "KB155",
+      "status": "fallback",
+      "question": "በአክሱም የት ማረፍ እችላለሁ?",
+      "record_type": "fallback"
+    },
+    {
+      "id": "V3-KB156",
+      "intent": "travel_budget",
+      "entity": "axum",
+      "origin": null,
+      "entry": "KB156",
+      "status": "fallback",
+      "question": "ወደ አክሱም የጉዞ በጀት ስንት ነው?",
+      "record_type": "fallback"
+    },
+    {
+      "id": "V3-KB157",
+      "intent": "travel_safety",
+      "entity": "axum",
+      "origin": null,
+      "entry": "KB157",
+      "status": "fallback",
+      "question": "ወደ አክሱም መጓዝ ደህንነቱ የተጠበቀ ነው?",
+      "record_type": "fallback"
+    },
+    {
+      "id": "V3-KB158",
+      "intent": "itinerary_planning",
+      "entity": "arba_minch",
+      "origin": null,
+      "entry": "KB158",
+      "status": "answer",
+      "question": "ለአርባ ምንጭ ጉብኝት የጉዞ ዕቅድ እፈልጋለሁ።",
+      "record_type": "conditional_guidance"
+    },
+    {
+      "id": "V3-KB159",
+      "intent": "opening_hours",
+      "entity": "arba_minch",
+      "origin": null,
+      "entry": "KB159",
+      "status": "fallback",
+      "question": "የአርባ ምንጭ መስህቦች መክፈቻ ሰዓት ስንት ነው?",
+      "record_type": "fallback"
+    },
+    {
+      "id": "V3-KB160",
+      "intent": "travel_budget",
+      "entity": "arba_minch",
+      "origin": null,
+      "entry": "KB160",
+      "status": "fallback",
+      "question": "ወደ አርባ ምንጭ የጉዞ በጀት ስንት ነው?",
+      "record_type": "fallback"
+    },
+    {
+      "id": "V3-KB161",
+      "intent": "travel_safety",
+      "entity": "arba_minch",
+      "origin": null,
+      "entry": "KB161",
+      "status": "fallback",
+      "question": "ወደ አርባ ምንጭ መጓዝ ደህንነቱ የተጠበቀ ነው?",
+      "record_type": "fallback"
+    },
+    {
+      "id": "V3-KB162",
+      "intent": "itinerary_planning",
+      "entity": "bishoftu",
+      "origin": null,
+      "entry": "KB162",
+      "status": "answer",
+      "question": "ለቢሾፍቱ ጉብኝት የጉዞ ዕቅድ እፈልጋለሁ።",
+      "record_type": "conditional_guidance"
+    },
+    {
+      "id": "V3-KB163",
+      "intent": "opening_hours",
+      "entity": "bishoftu",
+      "origin": null,
+      "entry": "KB163",
+      "status": "fallback",
+      "question": "የቢሾፍቱ መስህቦች መክፈቻ ሰዓት ስንት ነው?",
+      "record_type": "fallback"
+    },
+    {
+      "id": "V3-KB164",
+      "intent": "travel_budget",
+      "entity": "bishoftu",
+      "origin": null,
+      "entry": "KB164",
+      "status": "fallback",
+      "question": "ወደ ቢሾፍቱ የጉዞ በጀት ስንት ነው?",
+      "record_type": "fallback"
+    },
+    {
+      "id": "V3-KB165",
+      "intent": "travel_safety",
+      "entity": "bishoftu",
+      "origin": null,
+      "entry": "KB165",
+      "status": "fallback",
+      "question": "ወደ ቢሾፍቱ መጓዝ ደህንነቱ የተጠበቀ ነው?",
+      "record_type": "fallback"
+    },
+    {
+      "id": "V3-KB166",
+      "intent": "itinerary_planning",
+      "entity": "simien",
+      "origin": null,
+      "entry": "KB166",
+      "status": "answer",
+      "question": "ለየሰሜን ተራሮች ጉብኝት የጉዞ ዕቅድ እፈልጋለሁ።",
+      "record_type": "conditional_guidance"
+    },
+    {
+      "id": "V3-KB167",
+      "intent": "opening_hours",
+      "entity": "simien",
+      "origin": null,
+      "entry": "KB167",
+      "status": "fallback",
+      "question": "የየሰሜን ተራሮች መስህቦች መክፈቻ ሰዓት ስንት ነው?",
+      "record_type": "fallback"
+    },
+    {
+      "id": "V3-KB168",
+      "intent": "travel_budget",
+      "entity": "simien",
+      "origin": null,
+      "entry": "KB168",
+      "status": "fallback",
+      "question": "ወደ የሰሜን ተራሮች የጉዞ በጀት ስንት ነው?",
+      "record_type": "fallback"
+    },
+    {
+      "id": "V3-KB169",
+      "intent": "travel_safety",
+      "entity": "simien",
+      "origin": null,
+      "entry": "KB169",
+      "status": "fallback",
+      "question": "ወደ የሰሜን ተራሮች መጓዝ ደህንነቱ የተጠበቀ ነው?",
+      "record_type": "fallback"
+    },
+    {
+      "id": "V3-KB170",
+      "intent": "itinerary_planning",
+      "entity": "bale_mountains",
+      "origin": null,
+      "entry": "KB170",
+      "status": "answer",
+      "question": "ለየባሌ ተራሮች ጉብኝት የጉዞ ዕቅድ እፈልጋለሁ።",
+      "record_type": "conditional_guidance"
+    },
+    {
+      "id": "V3-KB171",
+      "intent": "opening_hours",
+      "entity": "bale_mountains",
+      "origin": null,
+      "entry": "KB171",
+      "status": "fallback",
+      "question": "የየባሌ ተራሮች መስህቦች መክፈቻ ሰዓት ስንት ነው?",
+      "record_type": "fallback"
+    },
+    {
+      "id": "V3-KB172",
+      "intent": "travel_budget",
+      "entity": "bale_mountains",
+      "origin": null,
+      "entry": "KB172",
+      "status": "fallback",
+      "question": "ወደ የባሌ ተራሮች የጉዞ በጀት ስንት ነው?",
+      "record_type": "fallback"
+    },
+    {
+      "id": "V3-KB173",
+      "intent": "travel_safety",
+      "entity": "bale_mountains",
+      "origin": null,
+      "entry": "KB173",
+      "status": "fallback",
+      "question": "ወደ የባሌ ተራሮች መጓዝ ደህንነቱ የተጠበቀ ነው?",
+      "record_type": "fallback"
+    },
+    {
+      "id": "V3-KB174",
+      "intent": "itinerary_planning",
+      "entity": "danakil",
+      "origin": null,
+      "entry": "KB174",
+      "status": "answer",
+      "question": "ለዳናክል ጉብኝት የጉዞ ዕቅድ እፈልጋለሁ።",
+      "record_type": "conditional_guidance"
+    },
+    {
+      "id": "V3-KB175",
+      "intent": "accommodation",
+      "entity": "danakil",
+      "origin": null,
+      "entry": "KB175",
+      "status": "fallback",
+      "question": "በዳናክል የት ማረፍ እችላለሁ?",
+      "record_type": "fallback"
+    },
+    {
+      "id": "V3-KB176",
+      "intent": "entrance_fee",
+      "entity": "danakil",
+      "origin": null,
+      "entry": "KB176",
+      "status": "fallback",
+      "question": "በዳናክል የመግቢያ ክፍያ ስንት ነው?",
+      "record_type": "fallback"
+    },
+    {
+      "id": "V3-KB177",
+      "intent": "opening_hours",
+      "entity": "danakil",
+      "origin": null,
+      "entry": "KB177",
+      "status": "fallback",
+      "question": "የዳናክል መስህቦች መክፈቻ ሰዓት ስንት ነው?",
+      "record_type": "fallback"
+    },
+    {
+      "id": "V3-KB178",
+      "intent": "travel_budget",
+      "entity": "danakil",
+      "origin": null,
+      "entry": "KB178",
+      "status": "fallback",
+      "question": "ወደ ዳናክል የጉዞ በጀት ስንት ነው?",
+      "record_type": "fallback"
+    },
+    {
+      "id": "V3-KB179",
+      "intent": "best_time_to_visit",
+      "entity": "danakil",
+      "origin": null,
+      "entry": "KB179",
+      "status": "fallback",
+      "question": "ዳናክልን ለመጎብኘት ተስማሚ ጊዜ መቼ ነው?",
+      "record_type": "fallback"
+    }
+  ]
+}

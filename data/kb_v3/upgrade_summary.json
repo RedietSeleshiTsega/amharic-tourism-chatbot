@@ -1,0 +1,51 @@
+{
+  "v2_records": 75,
+  "v3_records": 179,
+  "new_records": 104,
+  "new_record_types": {
+    "fact": 49,
+    "conditional_guidance": 19,
+    "fallback": 36
+  },
+  "destinations": [
+    "addis_ababa",
+    "hawassa",
+    "harar",
+    "lalibela",
+    "gondar",
+    "bahir_dar",
+    "axum",
+    "arba_minch",
+    "bishoftu",
+    "simien",
+    "bale_mountains",
+    "danakil"
+  ],
+  "coverage_topics": [
+    "location_information",
+    "transportation",
+    "tourist_attractions",
+    "tourist_activities",
+    "historical_information",
+    "cultural_information",
+    "festival_information",
+    "accommodation",
+    "best_time_to_visit",
+    "itinerary_planning",
+    "entrance_fee",
+    "opening_hours",
+    "travel_budget",
+    "travel_safety",
+    "traditional_food"
+  ],
+  "source_count": 71,
+  "known_limitations": "Not every intent is applicable to every destination; no live prices, schedules, or safety assurances. New Amharic wording has received an AI-assisted editorial review, not independent human review or factual re-verification. Fallback statements are not verified facts.",
+  "ai_language_review": {
+    "scope": "104 new V3 records (KB076–KB179)",
+    "records_reviewed": 104,
+    "answers_revised": 104,
+    "independent_human_review_completed": false,
+    "new_factual_verification_performed": false,
+    "prior_75_records_unchanged": true
+  }
+}

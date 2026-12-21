@@ -1,0 +1,346 @@
+{
+  "scope": "Hand-authored development examples, including previously observed errors; not independent test data.",
+  "cases": [
+    {
+      "id": "P01",
+      "question": "ላሊበላ በምን ትታወቃለች?",
+      "intent": "tourist_attractions",
+      "entities": [
+        "lalibela"
+      ],
+      "entries": [
+        "KB018"
+      ],
+      "statuses": [
+        "answer"
+      ]
+    },
+    {
+      "id": "P02",
+      "question": "ሐረርን ለመጎብኘት ምን መረጃ አለ?",
+      "intent": "tourist_attractions",
+      "entities": [
+        "harar"
+      ],
+      "entries": [
+        "KB003"
+      ],
+      "statuses": [
+        "answer"
+      ]
+    },
+    {
+      "id": "P03",
+      "question": "ከአዲስ አበባ ወደ ሐዋሳ እንዴት መሄድ እችላለሁ?",
+      "intent": "transportation",
+      "entities": [
+        "addis_ababa",
+        "hawassa"
+      ],
+      "entries": [
+        "KB104"
+      ],
+      "statuses": [
+        "answer"
+      ]
+    },
+    {
+      "id": "P04",
+      "question": "የሐረር ታሪክ ምንድን ነው?",
+      "intent": "historical_information",
+      "entities": [
+        "harar"
+      ],
+      "entries": [
+        "KB068"
+      ],
+      "statuses": [
+        "answer"
+      ]
+    },
+    {
+      "id": "P05",
+      "question": "በሐዋሳ ምን መጎብኘት እችላለሁ?",
+      "intent": "tourist_attractions",
+      "entities": [
+        "hawassa"
+      ],
+      "entries": [
+        "KB070"
+      ],
+      "statuses": [
+        "answer"
+      ]
+    },
+    {
+      "id": "P06",
+      "question": "ከአዲስ አበባ ወደ ላሊበላ እንዴት መሄድ እችላለሁ?",
+      "intent": "transportation",
+      "entities": [
+        "addis_ababa",
+        "lalibela"
+      ],
+      "entries": [
+        "KB002"
+      ],
+      "statuses": [
+        "answer"
+      ]
+    },
+    {
+      "id": "P07",
+      "question": "ከአዲስ አበባ ወደ ጎንደር እንዴት መሄድ እችላለሁ?",
+      "intent": "transportation",
+      "entities": [
+        "addis_ababa",
+        "gondar"
+      ],
+      "entries": [
+        "KB108"
+      ],
+      "statuses": [
+        "answer"
+      ]
+    },
+    {
+      "id": "P08",
+      "question": "የባሕር ዳር ታሪክ ምንድን ነው?",
+      "intent": "historical_information",
+      "entities": [
+        "bahir_dar"
+      ],
+      "entries": [
+        "KB083"
+      ],
+      "statuses": [
+        "answer"
+      ]
+    },
+    {
+      "id": "P09",
+      "question": "አክሱም የት ነው?",
+      "intent": "location_information",
+      "entities": [
+        "axum"
+      ],
+      "entries": [
+        "KB080"
+      ],
+      "statuses": [
+        "answer"
+      ]
+    },
+    {
+      "id": "P10",
+      "question": "በአርባ ምንጭ ማረፊያ አለ?",
+      "intent": "accommodation",
+      "entities": [
+        "arba_minch"
+      ],
+      "entries": [
+        "KB125"
+      ],
+      "statuses": [
+        "answer"
+      ]
+    },
+    {
+      "id": "P11",
+      "question": "በቢሾፍቱ ምን በዓል ይከበራል?",
+      "intent": "festival_information",
+      "entities": [
+        "bishoftu"
+      ],
+      "entries": [
+        "KB100"
+      ],
+      "statuses": [
+        "answer"
+      ]
+    },
+    {
+      "id": "P12",
+      "question": "በአዲስ አበባ ሆቴል አለ?",
+      "intent": "accommodation",
+      "entities": [
+        "addis_ababa"
+      ],
+      "entries": [
+        "KB124"
+      ],
+      "statuses": [
+        "answer"
+      ]
+    },
+    {
+      "id": "P13",
+      "question": "የባሌ ተራሮች መክፈቻ ሰዓት መቼ ነው?",
+      "intent": "opening_hours",
+      "entities": [
+        "bale_mountains"
+      ],
+      "entries": [
+        "KB171"
+      ],
+      "statuses": [
+        "fallback"
+      ]
+    },
+    {
+      "id": "P14",
+      "question": "የዳናክል መግቢያ ክፍያ ስንት ነው?",
+      "intent": "entrance_fee",
+      "entities": [
+        "danakil"
+      ],
+      "entries": [
+        "KB176"
+      ],
+      "statuses": [
+        "fallback"
+      ]
+    },
+    {
+      "id": "P15",
+      "question": "የሰሜን ተራሮች የጉዞ ዕቅድ እፈልጋለሁ።",
+      "intent": "itinerary_planning",
+      "entities": [
+        "simien"
+      ],
+      "entries": [
+        "KB166"
+      ],
+      "statuses": [
+        "answer"
+      ]
+    },
+    {
+      "id": "P16",
+      "question": "ከጎንደር ወደ የሰሜን ተራሮች እንዴት መሄድ እችላለሁ?",
+      "intent": "transportation",
+      "entities": [
+        "gondar",
+        "simien"
+      ],
+      "entries": [
+        "KB114"
+      ],
+      "statuses": [
+        "answer"
+      ]
+    },
+    {
+      "id": "P17",
+      "question": "ላሊበላን ለመጎብኘት ተስማሚ ጊዜ መቼ ነው?",
+      "intent": "best_time_to_visit",
+      "entities": [
+        "lalibela"
+      ],
+      "entries": [
+        "KB120"
+      ],
+      "statuses": [
+        "answer"
+      ]
+    },
+    {
+      "id": "P18",
+      "question": "ወደ ሐዋሳ የጉዞ በጀት ስንት ይሆናል?",
+      "intent": "travel_budget",
+      "entities": [
+        "hawassa"
+      ],
+      "entries": [
+        "KB139"
+      ],
+      "statuses": [
+        "fallback"
+      ]
+    },
+    {
+      "id": "P19",
+      "question": "What attractions can I visit in Bishoftu?",
+      "intent": "tourist_attractions",
+      "entities": [
+        "bishoftu"
+      ],
+      "entries": [
+        "KB040"
+      ],
+      "statuses": [
+        "answer"
+      ]
+    },
+    {
+      "id": "P20",
+      "question": "Where is Aksum?",
+      "intent": "location_information",
+      "entities": [
+        "axum"
+      ],
+      "entries": [
+        "KB080"
+      ],
+      "statuses": [
+        "answer"
+      ]
+    },
+    {
+      "id": "P21",
+      "question": "Where can I stay in Harar?",
+      "intent": "accommodation",
+      "entities": [
+        "harar"
+      ],
+      "entries": [
+        "KB126"
+      ],
+      "statuses": [
+        "answer"
+      ]
+    },
+    {
+      "id": "P22",
+      "question": "Is it safe to travel to Danakil?",
+      "intent": "travel_safety",
+      "entities": [
+        "danakil"
+      ],
+      "entries": [
+        "KB005"
+      ],
+      "statuses": [
+        "answer"
+      ]
+    },
+    {
+      "id": "P23",
+      "question": "What are the opening hours in Hawassa?",
+      "intent": "opening_hours",
+      "entities": [
+        "hawassa"
+      ],
+      "entries": [
+        "KB138"
+      ],
+      "statuses": [
+        "fallback"
+      ]
+    },
+    {
+      "id": "P24",
+      "question": "ፓይዘን እንዴት ልማር?",
+      "out_of_scope": true
+    },
+    {
+      "id": "P25",
+      "question": "Explain Python decorators",
+      "out_of_scope": true
+    },
+    {
+      "id": "P26",
+      "question": "Solve the equation 2x + 3 = 9",
+      "out_of_scope": true
+    }
+  ]
+}
